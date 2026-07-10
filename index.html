@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUCIA · Agente conversacional local</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <div class="app">
+
+    <aside class="sidebar">
+      <button id="newChatBtn" class="new-chat-btn">
+        <span class="plus">+</span> Nueva conversación
+      </button>
+
+      <div class="conversations" id="conversations"></div>
+
+      <div class="sidebar-footer">
+        <div class="stat" id="statVocab">Vocabulario: —</div>
+        <div class="stat" id="statMsgs">Mensajes: —</div>
+        <div class="stat" id="engineStatus">Motor: —</div>
+        <div class="badge-local">● 100% local</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="chat-header">
+        <div class="chat-title" id="chatTitle">LUCIA</div>
+        <div class="chat-sub">agente conversacional local · es / en / fr</div>
+      </header>
+
+      <div class="messages" id="messages">
+        <div class="empty-state" id="emptyState">
+          <div class="empty-icon">L</div>
+          <h2>LUCIA</h2>
+          <p>Agente conversacional local, entrenado sobre tu propia base de vocabulario e intenciones.
+          Escribe algo para empezar — todo corre en tu máquina, sin API externa.</p>
+        </div>
+      </div>
+
+      <form id="composer" class="composer">
+        <textarea id="input" placeholder="Escribe un mensaje..." rows="1"></textarea>
+        <button type="submit" id="sendBtn" aria-label="Enviar">➤</button>
+      </form>
+    </main>
+
+  </div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
